@@ -1,5 +1,7 @@
 # Pukey Goddess Shot Trick — исправление роликов на macOS
 
+[English](README.en.md)
+
 Исправление чёрных кат-сцен в Steam-версии игры (App ID 4150720) для Apple Silicon, NotProton 1.2.9 и **CrossOver Preview 27.0.0.41073**. Выберите DLL для своего раннера. [Настройка Engine.ini](Engine.ini) одинакова для обеих версий.
 
 | Раннер | Готовая DLL | Папка внутри раннера |
